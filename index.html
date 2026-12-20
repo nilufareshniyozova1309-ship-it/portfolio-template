@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalist Developer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #020617;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 32px 0;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+        nav a {
+            color: #94a3b8;
+            text-decoration: none;
+            margin-left: 24px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #10b981;
+        }
+        .hero {
+            padding: 80px 0;
+        }
+        .greeting {
+            color: #10b981;
+            font-family: monospace;
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+        h1 {
+            font-size: 56px;
+            color: #ffffff;
+            line-height: 1.1;
+            margin-bottom: 16px;
+        }
+        h2 {
+            font-size: 36px;
+            color: #94a3b8;
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+        .hero p {
+            max-width: 550px;
+            color: #94a3b8;
+            margin-bottom: 32px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #10b981;
+            color: #020617;
+            font-weight: bold;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #34d399;
+        }
+        .projects {
+            padding: 60px 0;
+        }
+        .section-title {
+            font-size: 24px;
+            color: #ffffff;
+            border-bottom: 1px solid #1e293b;
+            padding-bottom: 12px;
+            margin-bottom: 32px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+        .card {
+            background-color: #0f172a;
+            border: 1px solid #1e293b;
+            padding: 24px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+        .card:hover {
+            border-color: #10b981;
+            transform: translateY(-4px);
+        }
+        .card h4 {
+            font-size: 20px;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        .card p {
+            color: #94a3b8;
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .tags {
+            color: #10b981;
+            font-family: monospace;
+            font-size: 12px;
+            margin-bottom: 16px;
+        }
+        .card-link {
+            color: #ffffff;
+            font-size: 14px;
+            text-decoration: underline;
+        }
+        .card-link:hover {
+            color: #10b981;
+        }
+        .contact {
+            text-align: center;
+            padding: 80px 0;
+        }
+        .contact h3 {
+            font-size: 32px;
+            color: #ffffff;
+            margin-bottom: 16px;
+        }
+        .contact p {
+            color: #94a3b8;
+            max-width: 450px;
+            margin: 0 auto 32px;
+        }
+        .btn-outline {
+            display: inline-block;
+            border: 1px solid #10b981;
+            color: #10b981;
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn-outline:hover {
+            background-color: rgba(16, 185, 129, 0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 32px 0;
+            font-size: 12px;
+            color: #475569;
+            border-top: 1px solid #0f172a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <a href="#" class="logo">DEV.NAME</a>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <section id="about" class="hero">
+            <p class="greeting">Hi, my name is</p>
+            <h1>Alex Morgan.</h1>
+            <h2>I build fast & clean web solutions.</h2>
+            <p>I am a software developer specializing in building exceptional digital experiences. Currently focused on scalable web applications and automation tools.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </section>
+
+        <section id="projects" class="projects">
+            <h3 class="section-title">Featured Projects</h3>
+            <div class="grid">
+                <div class="card">
+                    <h4>Project Alpha</h4>
+                    <p>A modern web application built for task automation and productivity tracking.</p>
+                    <div class="tags">Python • HTML • CSS</div>
+                    <a href="#" class="card-link">Live Demo →</a>
+                </div>
+                <div class="card">
+                    <h4>Crypto Tracker Bot</h4>
+                    <p>Real-time Telegram notification system for monitoring market price changes.</p>
+                    <div class="tags">Python • API • Telegram</div>
+                    <a href="#" class="card-link">GitHub Repo →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h3>Get In Touch</h3>
+            <p>Have a project in mind or just want to say hi? My inbox is always open.</p>
+            <a href="mailto:hello@example.com" class="btn-outline">Say Hello</a>
+        </section>
+    </div>
+
+    <footer>
+        Built with Clean HTML & CSS.
+    </footer>
+
+</body>
+</html>
